@@ -1,0 +1,10 @@
+flask
+gunicorn
+pytest
+job-feed-solution
+    └── job-feed-starter
+         ├── requirements.txt
+         ├── app.py
+         ├── jobfeed
+         ├── tests
+         └── data
